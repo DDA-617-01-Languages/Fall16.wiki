@@ -1,2 +1,7 @@
-Click on a link to download reading.
+# Readings
 
+_Click on links to download:_
+
+“What is Code?” in Form + Code by Casey Reas, Chandler McWilliams, LUST (2010): Pages 10-25 (link will be up shortly)
+
+[“Interactivity- who cares?” by Simon Penny (2010). ](https://www.dropbox.com/s/heu47jykzdd6m5s/1_Interactivity_Penny.pdf?dl=0)
