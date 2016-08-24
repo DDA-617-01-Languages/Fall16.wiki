@@ -1,4 +1,4 @@
-**# Syllabus  **
+# SYLLABUS
 ## **DDA 617-01: LANGUAGES (INTERACTIVE)**  
 Department of Digital Arts: Fall 2016  
 Pratt Institute: School of Art + Design  
