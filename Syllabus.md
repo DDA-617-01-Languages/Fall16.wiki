@@ -26,9 +26,12 @@ _Please bring the following to every class:_
 * Headphones, for open studio time-- nothing fancy needed.
 
 ## PROJECTS AND ASSIGNMENTS  
-* Weekly short study assignments demonstrating programming proficiency and creative concept development.
+  
+* Weekly readings and technical exercises, for developing programming foundation and building conceptual framework.   
+  
+* Weekly creative short study assignments, demonstrating programming proficiency and creative concept development.
 
-* Two short art reviews of code-based, interactive artworks in NYC
+* Two short art reviews of code-based, interactive artworks in NYC 
 * Midterm project – a largely self-directed work exploring the topics covered in the first half of the semester, using Processing.  
 
 * Final project – creation of a complete digital artwork realized through Processing, supported by independent research and iterative project development.
