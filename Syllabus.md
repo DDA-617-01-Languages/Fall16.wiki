@@ -11,6 +11,10 @@ Contact: aberkoy@pratt.edu
 Office Hours by appointment    
 Class GitHub Repository: https://github.com/DDA-617-01-Languages/Fall16     
   
+### (THE OFFICIAL) COURSE DESCRIPTION  
+This course is an introduction to programming as a means of artistic expression. The focus is on developing computer languages literacy with an emphasis on techniques and applications to the visual arts. The goal is to facilitate the expression, concept realization and enable rapid idea prototyping. Programming concepts will be related to concepts from 20th century art history and parallel developments in contemporary visual arts. Instruction is based primarily in Processing, but will explore other coding platforms so that students are familiar with the various types of languages.   
+
+
 ### COURSE GOALS    
 This course will provide the programming fundamentals necessary to create software based and software driven art and design. In addition, the course can be used as a stepping stone towards more complex (but not necessarily more powerful) programming environments such as Javascript, ActionScript, MEL, Java, C/C++, OpenFrameWorks.    
   
