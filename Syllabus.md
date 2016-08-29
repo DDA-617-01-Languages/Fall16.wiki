@@ -50,7 +50,12 @@ Institute policy states that no more than 3 absences are allowed before the stud
 
 For any absence, it is the student’s responsibility to inquire with classmates for notes, make up any exercises completed in class, and to complete impending assignments. 
 
-_Your participation in the class is vital, not just for your grade, but for the health of the class._ Participation includes completing your work on time, offering thoughtful feedback in critiques, bringing relevant ideas and questions to class discussions, and making positive contributions to the classroom community.
+_Your participation in the class is vital, not just for your grade, but for the health of the class._ Participation includes completing your work on time, offering thoughtful feedback in critiques, bringing relevant ideas and questions to class discussions, and making positive contributions to the classroom community.  
+  
+## ADDITIONAL INSTITUTE POLICIES  
+This course adheres to all academic integrity, plagiarism, computer and network use policies, listed in the bulletin.  
+  
+This course adheres to all Pratt policies on students with disabilities as listed in the bulletin.  Students who require special accommodations for disabilities must obtain clearance from the Office of Disability Services at the beginning of the semester. They should contact Mai McDonald Graves, Director of Disability Resource Center, 718-802-3123.
 
 ## GRADING  
 * Attendance and Participation: 20%  
