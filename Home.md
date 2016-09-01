@@ -11,7 +11,7 @@ Here you can download the [readings](https://github.com/DDA-617-01-Languages/Fal
 Here you can find the [class notes](https://github.com/DDA-617-01-Languages/Fall16/wiki/Class-Notes).
 
 ### Assignments:  
-[Week 1 (8/24)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-1)
-
+[Week 1 (8/24)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-1)  
+[Week 2 (8/31)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-2)
 
 
