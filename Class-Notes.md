@@ -25,3 +25,9 @@ _What can code allow art to do differently?_
 **Art/Code Propoganda:**  
 Casey Reas- Drawing with Code:  https://youtu.be/_8DMEHxOLQE  
 Working with Data:  https://youtu.be/99gMbK2QCKE 
+
+## WEEK 2 (8/31)    
+**TOPICS**   
+_Beginning with Algorithms: Instructions-Based Art_    
+
+Presentation: [Algorithmic Art](https://www.dropbox.com/s/8jysvh01a44dpvr/Algorithmic_Art.pdf?dl=0)
