@@ -1,4 +1,4 @@
-#**Assignment:  Week #3 (9/14)**
+#**Assignment:  Week #3 (9/7)**
   
   
 ### **Read and Do:**
