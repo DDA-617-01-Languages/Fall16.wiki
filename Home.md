@@ -8,7 +8,9 @@ Here is the [syllabus](https://github.com/DDA-617-01-Languages/Fall16/wiki/Sylla
 
 Here you can download the [readings](https://github.com/DDA-617-01-Languages/Fall16/wiki/Readings).  
   
-Here you can find the [class notes](https://github.com/DDA-617-01-Languages/Fall16/wiki/Class-Notes).
+Here you can find the [class notes](https://github.com/DDA-617-01-Languages/Fall16/wiki/Class-Notes).  
+  
+And [resources](https://github.com/DDA-617-01-Languages/Fall16/wiki/Resources).
 
 ### Assignments:  
 [Week 1 (8/24)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-1)  
