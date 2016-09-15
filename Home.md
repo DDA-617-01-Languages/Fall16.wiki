@@ -14,4 +14,4 @@ Here you can find the [class notes](https://github.com/DDA-617-01-Languages/Fall
 [Week 1 (8/24)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-1)  
 [Week 2 (8/31)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-2)  
 [Week 3 (9/7)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-3)
-
+[Week 4 (9/14)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-4)
