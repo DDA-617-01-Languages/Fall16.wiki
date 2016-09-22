@@ -13,7 +13,7 @@ Download under [readings](https://github.com/DDA-617-01-Languages/Fall16/wiki/Re
     
 
 ### **Midterm: Interactive Narrative**
-In Processing, create an interactive artwork using text and/or image, based on one of the following narrative models:  
+In Processing, create an interactive artwork using text and/or image, inspired by one of the following narrative models:  
 •	Phrasal template (like Mad Libs)      
 •	Hyperlink (like a Wiki)      
 •	Branching Narrative (Like CYOA)  
@@ -33,9 +33,12 @@ Recommendations:
 •	Code for the basic interaction before adding content.    
 •	Start simple. Add more flair and choices as time allows for it.  
 
-**Work in progress due by the beginning of our next class (9/28):**    
+**Concept sketch due by the beginning of our next class (9/28):**     
+Be prepared to discuss the overall concept and plan for your midterm project.  Create a sketch by hand (not in Processing) of the interactive structure.   
+
+
+**Work in progress due 10/5:**    
 Create a sketch in Processing demonstrating the basic interactive structure of your project. For example, if you are working with a CYOA model, I should see a sketch showing user input with branching conditionals, showing the basic user navigation of your project. Content is not needed at this stage-- you may substitute simple shapes, text, or simply print to the console. These sketches must work! Please push to GitHub with file name "midterm_WIP_yourName"       
 
-Also, please be prepared to discuss the overall concept and plan for your midterm project.   
 
-**Completed midterm projects are due on 10/5.**  
+**Completed midterm projects are due on 10/12.**  
