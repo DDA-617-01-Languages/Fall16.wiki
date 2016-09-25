@@ -83,14 +83,12 @@ TECHNIQUE
   
 **WEEK 3: 9/7**   
 TOPIC   
-* Interactive Images and Drawing Machines
-* Why use GitHub?  
+* Interactive Images and Drawing Machines 
   
 TECHNIQUE    
 * Flow: setup and draw, basic functions
 * Variables and data types, arithmetic and for loops
 * Basic input: mouseX, mouseY, pmouseX, pmouseY
-* Introduction to GitHub
   
 **WEEK 4: 9/14**   
 TOPIC   
@@ -106,12 +104,14 @@ TECHNIQUE
 TOPIC    
 * Interactive Structures and Nonlinear Narrative Models  
 (What can we take from experiments in interactive fiction, film, the web, and games? Looking at: hyperlink, phrasal templates, branching structures and CYOA, more)  
-* Media in Motion  
+* Media in Motion    
+* Why use GitHub?  
   
 TECHNIQUE    
+* State changes 
 * Loading images and fonts
-* Working with motion: speed, direction, translation  
-* State changes  
+* Working with motion: speed, direction, translation     
+* Introduction to GitHub
   
 **WEEK 6: 9/28**   
 TOPIC   
