@@ -94,17 +94,18 @@ TECHNIQUE
   
 **WEEK 4: 9/14**   
 TOPIC   
-* Creating Uncertainty
-* Interactive Structures and Nonlinear Narrative Models  
-(What can we take from experiments in interactive fiction, film, the web, and games? Looking at: hyperlink, phrasal templates, branching structures and CYOA, more)  
+* Creating Uncertainty    
+* If  
+* Loops and Iteration   
   
 TECHNIQUE    
 * Inputs continued: mouse and key press, events
 * If statements and conditionals, random function
   
 **WEEK 5: 9/21**   
-TOPIC   
-* Loops and Iteration
+TOPIC    
+* Interactive Structures and Nonlinear Narrative Models  
+(What can we take from experiments in interactive fiction, film, the web, and games? Looking at: hyperlink, phrasal templates, branching structures and CYOA, more)  
 * Media in Motion  
   
 TECHNIQUE    
