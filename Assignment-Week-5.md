@@ -37,7 +37,7 @@ Be prepared to discuss the overall concept and plan for your midterm project.  C
 
 
 **Work in progress due 10/5:**    
-Create a sketch in Processing demonstrating the basic interactive structure of your project. For example, if you are working with a CYOA model, I should see a sketch showing user input with branching conditionals, showing the basic user navigation of your project. Content is not needed at this stage-- you may substitute simple shapes, text, or simply print to the console. These sketches must work! Please push to GitHub with file name "midterm_WIP_yourName"       
+Create a sketch in Processing demonstrating the basic interactive structure and logic of your project. For example, if you are working with a CYOA model, I should see a sketch showing user input with branching conditionals, showing the basic user navigation of your project. Content is not needed at this stage-- you may substitute simple shapes, text, or simply print to the console. These sketches must work! Please push to GitHub with file name "midterm_WIP_yourName"       
 
 
 **Completed midterm projects are due on 10/12.**    
