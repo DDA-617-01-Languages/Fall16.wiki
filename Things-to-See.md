@@ -1,0 +1,31 @@
+_This is a list of shows and events featuring code-driven art and design (and all qualify for reviews).      
+Please email with additions!_  
+  
+
+### EXHIBITS
+[Casey Reas: There’s No Distance](http://www.bitforms.com/exhibitions/reas-2016)  
+September 10 – October 16, 2016  
+at [Bitforms Gallery](http://www.bitforms.com)   
+Free   
+  
+[Take Me (I'm Yours).](http://thejewishmuseum.org/exhibitions/take-me-im-yours#about)      
+September 16, 2016 – February 5, 2017  
+at [The Jewish Museum](http://thejewishmuseum.org)   
+$7.50 student admission  
+Pay what you wish on Thursdays 5-8 PM
+
+[The Immersion Room](http://www.cooperhewitt.org/events/current-exhibitions/immersion-room/), [Process Lab](http://www.cooperhewitt.org/events/current-exhibitions/process-lab/), more...   
+Ongoing  
+at [Cooper Hewitt](http://www.cooperhewitt.org)  
+$7 student admission  
+
+### EVENTS  
+[Maker Faire](http://makerfaire.com)  
+October 1 and 2, 2016  
+at [New York Hall of Science](http://nysci.org)   
+$25 student tickets through website  
+  
+[ArtCade Con](http://www.culturehub.org/events/2016/10/28/artcade-con)  
+October 28 and 29, 2016.  
+at [CultureHub](http://www.culturehub.org)  
+$10 student tickets
