@@ -112,27 +112,36 @@ TECHNIQUE
 * Loading images and fonts
 * Working with motion: speed, direction, translation     
 * Introduction to GitHub
+    
+**WEEK 6: 9/28**     
+ TOPIC   
+* Interactive Structures Continued  
   
-**WEEK 6: 9/28**   
+TECHNIQUE    
+* State changes, continued  
+* Timers
+
+**WEEK 7: 10/5**     
 TOPIC   
-* Modularity
+* Modularity  
+* Interactivity Beyond the Computer Screen: Alternative Controllers and Interfaces  
+(What else can we do with these Interactive Models?)
   
 TECHNIQUE    
 * Creating functions
   
-**WEEK 7: 10/5 (MIDTERM PROJECTS DUE)**   
+**WEEK 8: 10/12**   (MIDTERM PROJECTS DUE)**   
 Midterm presentations / critiques  
-  
-**WEEK 8: 10/12**   
+    
 TOPIC   
 * Object Oriented Programming 
-
-  
+ 
 TECHNIQUE    
 * Intro to OOP 
   
 **WEEK 9: 10/19**   
 TOPIC   
+* OOP Continued
 * Arrays
 * Building Interactive Projects
 (What are some best practices and strategies for organizing?  
