@@ -2,7 +2,13 @@ _This is a list of shows and events featuring code-driven art and design (and al
 Please email with additions!_  
   
 
-### EXHIBITS
+### EXHIBITS  
+  
+[Random International: On the Body](http://www.pacegallery.com/exhibitions/12822/on-the-body)  
+September 23 - October 22, 2016  
+at [Pace Gallery](http://www.pacegallery.com)  
+Free      
+
 [Casey Reas: There’s No Distance](http://www.bitforms.com/exhibitions/reas-2016)  
 September 10 – October 16, 2016  
 at [Bitforms Gallery](http://www.bitforms.com)   
