@@ -1,6 +1,6 @@
 _This is the spot for class notes: topics discussed, questions asked, videos watched._
 
-## WEEK 1 (8/24)  
+## (8/24)  
 
 **Where have we been, and where are we going?**  
  The Senster (1970) – Edward Ihnatowicz:  https://youtu.be/1jDt5unArNk   
@@ -22,10 +22,10 @@ _What can code allow art to do differently?_
 Casey Reas- Drawing with Code:  https://youtu.be/_8DMEHxOLQE  
 Working with Data:  https://youtu.be/99gMbK2QCKE 
 
-## WEEK 2 (8/31)    
+## (8/31)    
 Presentation: [Algorithmic Art](https://www.dropbox.com/s/8jysvh01a44dpvr/Algorithmic_Art.pdf?dl=0)  
   
-## WEEK 5 (9/21)    
+## (9/21)    
 
 **NONLINEAR / INTERACTIVE STORY MODELS**  
   
@@ -49,7 +49,7 @@ Coming Out Simulator, by Nicky Case: https://ncase.itch.io/coming-out-simulator-
 **Narrative Structures and Multiple State Systems**  
 http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm     
 
-## WEEK 7 (10/5)     
+## (10/5)     
   
 **GETTING INTERACTIVE BEYOND THE COMPUTER SCREEN:   
 ALTERNATIVE CONTROLLERS AND INTERFACES**  
@@ -94,7 +94,23 @@ https://youtu.be/I5__9hq-yas
   
 Cockroach Controlled Robot (2006) by Garnet Hertz     
 (Cockroach controller)  
-https://youtu.be/kA87IctQ17U     
+https://youtu.be/kA87IctQ17U       
+
+## (10/19)     
+  
+**ARRAYS**  
+  
+Voice Tunnel (2013), by Rafael Lozano Hemmer  
+http://www.lozano-hemmer.com/voice_tunnel.php   
+  
+Voice Array (2011), by Hemmer (similar to previous project, gallery scale)    
+http://www.lozano-hemmer.com/voice_array.php   
+  
+Keep Calm and Tickle the Dog (2014), by Raven Kwok  
+https://www.openprocessing.org/sketch/167470 
+  
+
+  
 
  
   
