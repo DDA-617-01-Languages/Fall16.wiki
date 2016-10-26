@@ -24,7 +24,8 @@ And [resources](https://github.com/DDA-617-01-Languages/Fall16/wiki/Resources).
 [Week 7 (10/5)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-7)  
 [Week 8 (10/12)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-8)    
 [Week 9 (10/19)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-9)    
-[Week 10 (10/26) In Class](https://github.com/DDA-617-01-Languages/Fall16/wiki/In-Class-Week-10)
+[Week 10 (10/26) In Class](https://github.com/DDA-617-01-Languages/Fall16/wiki/In-Class-Week-10)  
+[Week 10 (10/26)](https://github.com/DDA-617-01-Languages/Fall16/wiki/Assignment-Week-10)  
   
 ###  Class Repositories:   
 [Ashley](https://github.com/ashelysun616/Languages_Ashely-YIHAN-)       
