@@ -3,8 +3,8 @@
 **First, let's review analogue input in Arduino, using an LDR.**   
 
 _From Make: Getting Started with Arduino (Third Edition)_ 
-Pages 66-72: read and complete the exercises     
-(Download under "Readings" on the Wiki)    
+Read Pages 66-72 (Download under "Readings" on the Wiki)        
+Complete Exercises 5-3 and 5-5.  
 
 Not sure of your resistor values, and without a multimeter?  Here is a handy chart:  
 http://dlnmh9ip6v2uc.cloudfront.net/images/products/10969-03.jpg  
