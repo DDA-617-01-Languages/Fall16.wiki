@@ -4,7 +4,10 @@
 
 _From Make: Getting Started with Arduino (Third Edition)_ 
 Pages 66-72: read and complete the exercises     
-(Download under "Readings" on the Wiki)  
+(Download under "Readings" on the Wiki)    
+
+Not sure of your resistor values, and without a multimeter?  Here is a handy chart:  
+http://dlnmh9ip6v2uc.cloudfront.net/images/products/10969-03.jpg  
 
 (Note: If your LDR is not behaving as expected, keep moving through the exercises until you get to Serial Communication, to find out the read values of the sensor. Create a condition for the LED to turn on/off in relation to the value range you are reading.)  
 
