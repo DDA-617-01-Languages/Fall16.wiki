@@ -9,7 +9,7 @@ Complete Exercises 5-3 and 5-5.
 Not sure of your resistor values, and without a multimeter?  Here is a handy chart:  
 http://dlnmh9ip6v2uc.cloudfront.net/images/products/10969-03.jpg  
 
-(Note: If your LDR is not behaving as expected, keep moving through the exercises until you get to Serial Communication, to find out the read values of the sensor. Create a condition for the LED to turn on/off in relation to the value range you are reading.)  
+(Note: If your LDR is not behaving as expected, keep moving through the exercises until you get to Serial Communication, to find out the read values of the sensor.)  
 
 
 **After completing the above exercises, sub in a Force Sensitive Resistor (FSR) for the LDR.**     
@@ -92,14 +92,23 @@ void draw(){
   println (val);    
 }  
 
+  
 ////////////////////////////////////////////////////////////////////////////////////  
 
 Follow the instructions for assigning a port in the Processing sketch.  
 Run the sketch and press your FSR. You should see an ellipse growing with increased pressure to the FSR.  
 Sub out the FSR for the LDR and run the sketch again.  
 
-  
-////////////////////////////////////////////////////////////////////////////////////  
+////////////////////////////////////////////////////////////////////////////////////    
+  **Important notes on using Serial in Arduino:**  
+ 
+* Use Serial.println() in your Arduino sketch to print values from Arduino to the Serial monitor in English. This is useful for troubleshooting.         
+* Use Serial.write() in your Arduino sketch to send values over the Serial port to use in Processing. It writes with binary data, not readable in English, but readable by Processing.    
+* Do not use Serial.println() and Serial.write() at the same time in your sketch.  
+* The Arduino Serial Monitor must be closed when Processing is trying to access the Serial port. 
+
+////////////////////////////////////////////////////////////////////////////////////   
+
 **And now put it to the test...**  
 Create another iteration of any of your previous Processing short studies. Integrate input from an FSR, LDR, push button, or another sensor of your choice. Note that if you use the push button, you will need to modify the code above to read from a digital pin.    
 
