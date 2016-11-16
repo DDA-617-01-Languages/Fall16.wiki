@@ -111,7 +111,8 @@ https://www.openprocessing.org/sketch/167470
 
 ## (10/26)     
   
-**VIDEO MIRRORS**       
+**VIDEO MIRRORS**         
+
 Daniel Rozin:  
 Wooden Mirror (1999):  http://www.smoothware.com/danny/woodenmirror.html   
 PomPom Mirror (2015):  http://www.bitforms.com/rozin/pompom-mirror  
@@ -125,7 +126,25 @@ Paparrazi Bots (2009), By Ken Rinaldo:  http://www.kenrinaldo.com/videos/?video_
 
 Shadow (2003), by Zack Booth Simpson and Adam Frank: https://youtu.be/plNDHfzTBn0 
   
-Entangled (2015), by Camille Utterback:  http://camilleutterback.com/projects/entangled/   
+Entangled (2015), by Camille Utterback:  http://camilleutterback.com/projects/entangled/     
+
+##  (11/16)      
+
+**SERIAL COMMUNICATION**   
+
+Here are a few more simple sketches demonstrating Serial Communication between Arduino and Processing.     
+Find the sketches in the Week 13 code folder.    
+
+**Example 1:**   
+Serial monitoring in Arduino: Sensor input changes LED brightness in Arduino. Monitors input in serial monitor.    
+**Example 2:**   
+Serial communication from Arduino to Processing: sensor input changes size of ellipse in Processing.    
+**Example 3:**  
+Serial communication from Processing to Arduino: move the ellipse in Processing to turn the LED on and off.    
+ 
+For more details:    
+https://learn.sparkfun.com/tutorials/connecting-arduino-to-processing 
+
   
 
   
