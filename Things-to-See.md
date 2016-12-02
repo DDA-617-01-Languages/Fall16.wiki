@@ -6,7 +6,23 @@ Please email with additions!_
 [R. Luke DuBois: The Choice Is Yours](http://www.bitforms.com/exhibitions/dubois-2016)  
 October 26 – December 23, 2016  
 at [Bitforms Gallery](http://www.bitforms.com)   
-Free  
+Free    
+    
+[Current Test Patterns and Transfer Download](http://bedfordandbowery.com/2016/11/the-current-museum-is-a-new-space-expanding-the-definition-of-digital-art/)    
+November 4- December 15, 2016    
+at [The Current Museum of Art](http://www.current.mu)  
+Free(?)   
+  
+[New York at its Core](http://thecreatorsproject.vice.com/blog/redesign-new-york-city-museum-experience)  
+Ongoing  
+at [Museum of the City of New York](http://mcny.org/nyatitscore)  
+$10 with student ID    
+  
+[Dreamlands](http://whitney.org/Exhibitions/Dreamlands)  
+October 28, 2016- February 5, 2017  
+at [Whitney Museum](http://whitney.org)  
+$17 Student admission  
+Fridays 7-10 PM Pay What You Wish
 
 [Take Me (I'm Yours).](http://thejewishmuseum.org/exhibitions/take-me-im-yours#about)      
 September 16, 2016 – February 5, 2017  
@@ -31,7 +47,12 @@ Free
   
 
 
-### EVENTS  
+### EVENTS    
+
+[CityTech Gravesend Inn Haunted House](http://www.gravesendinn.com)  
+October 20-31, 2016 (see [schedule](http://www.gravesendinn.com/schedule.html)).  
+at [Vorhees Theatre](http://www.gravesendinn.com/location.html)  
+$5 student tickets
 
 [ArtCade Con](http://www.culturehub.org/events/2016/10/28/artcade-con)  
 October 28 and 29, 2016.  
