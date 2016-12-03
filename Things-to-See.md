@@ -48,6 +48,11 @@ Free
 
 
 ### EVENTS    
+  
+[Eyebeam Holiday Hackshop](http://eyebeam.org/events/hackshop/)  
+December 10, 2016, 2-6 PM  
+at [Eyebeam](http://eyebeam.org)  
+Sliding Scale / Pay what you can   
 
 [CityTech Gravesend Inn Haunted House](http://www.gravesendinn.com)  
 October 20-31, 2016 (see [schedule](http://www.gravesendinn.com/schedule.html)).  
