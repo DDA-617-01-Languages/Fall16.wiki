@@ -38,6 +38,6 @@ And [resources](https://github.com/DDA-617-01-Languages/Fall16/wiki/Resources).
 [Hui](https://github.com/HuiDu60/Languages_HuiDu)    
 [Ling](https://github.com/rinrin22/Languages_Ling)       
 [Mengni](https://github.com/morn23/Languages_Mengni)   
-[Silvana](https://github.com/sdemikos/Languages_Silvana)     
+[Silvana](https://github.com/sdemikos/languages-desktop)     
 [Xinyan](https://github.com/XinyanW/Languages_Xinyan)  
 [Zsa Zsa](https://github.com/zsazsawen/Languages_ZsaZsa)
